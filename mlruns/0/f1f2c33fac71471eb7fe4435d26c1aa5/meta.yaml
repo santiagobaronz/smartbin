@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/sbaronzuleta/Documents/smartbin-mlops/mlruns/0/f1f2c33fac71471eb7fe4435d26c1aa5/artifacts
+end_time: 1762277910329
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: f1f2c33fac71471eb7fe4435d26c1aa5
+run_name: bright-cat-467
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762277907358
+status: 3
+tags: []
+user_id: sbaronzuleta

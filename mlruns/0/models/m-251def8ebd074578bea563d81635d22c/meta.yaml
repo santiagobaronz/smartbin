@@ -1,0 +1,10 @@
+artifact_location: file:///Users/sbaronzuleta/Documents/smartbin-mlops/mlruns/0/models/m-251def8ebd074578bea563d81635d22c/artifacts
+creation_timestamp: 1762277907627
+experiment_id: '0'
+last_updated_timestamp: 1762277910308
+model_id: m-251def8ebd074578bea563d81635d22c
+model_type: null
+name: model
+source_run_id: f1f2c33fac71471eb7fe4435d26c1aa5
+status: 2
+status_message: null

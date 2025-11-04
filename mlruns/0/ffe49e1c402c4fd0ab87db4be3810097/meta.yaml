@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/sbaronzuleta/Documents/smartbin-mlops/mlruns/0/ffe49e1c402c4fd0ab87db4be3810097/artifacts
+end_time: 1762277790633
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: ffe49e1c402c4fd0ab87db4be3810097
+run_name: wistful-conch-621
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762277790364
+status: 4
+tags: []
+user_id: sbaronzuleta

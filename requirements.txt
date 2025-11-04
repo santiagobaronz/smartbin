@@ -1,0 +1,9 @@
+scikit-learn
+pandas
+numpy
+mlflow
+fastapi
+uvicorn[standard]
+prometheus_client
+joblib
+pydantic
